@@ -1,0 +1,22 @@
+LIBRARY dxgi
+EXPORTS
+    ApplyCompatResolutionQuirking = _Proxy_ApplyCompatResolutionQuirking@8 @1
+    CompatString = Pass_CompatString @2
+    CompatValue = Pass_CompatValue @3
+    DXGIDumpJournal = Pass_DXGIDumpJournal @4
+    PIXBeginCapture = Pass_PIXBeginCapture @5
+    PIXEndCapture = Pass_PIXEndCapture @6
+    PIXGetCaptureState = Pass_PIXGetCaptureState @7
+    SetAppCompatStringPointer = _Proxy_SetAppCompatStringPointer@8 @8
+    UpdateHMDEmulationStatus = _Proxy_UpdateHMDEmulationStatus@4 @9
+    CreateDXGIFactory1 = _Proxy_CreateDXGIFactory1@8 @10
+    CreateDXGIFactory2 = _Proxy_CreateDXGIFactory2@12 @11
+    CreateDXGIFactory = _Proxy_CreateDXGIFactory@8 @12
+    DXGID3D10CreateDevice = Pass_DXGID3D10CreateDevice @13
+    DXGID3D10CreateLayeredDevice = Pass_DXGID3D10CreateLayeredDevice @14
+    DXGID3D10GetLayeredDeviceSize = Pass_DXGID3D10GetLayeredDeviceSize @15
+    DXGID3D10RegisterLayers = Pass_DXGID3D10RegisterLayers @16
+    DXGIDeclareAdapterRemovalSupport = Pass_DXGIDeclareAdapterRemovalSupport @17
+    DXGIDisableVBlankVirtualization = Pass_DXGIDisableVBlankVirtualization @18
+    DXGIGetDebugInterface1 = Pass_DXGIGetDebugInterface1 @19
+    DXGIReportAdapterConfiguration = Pass_DXGIReportAdapterConfiguration @20

@@ -1,0 +1,1252 @@
+{
+    "about":  "Files NODIX OptiScaler builds with that are not published here (NVIDIA and other modders). get-dependencies.ps1 downloads each from its public repository at the pinned commit.",
+    "files":  [
+                  {
+                      "path":  "external/nvngx_dlss_sdk/nvsdk_ngx.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/nvngx_dlss_sdk/nvsdk_ngx.h"
+                  },
+                  {
+                      "path":  "external/nvngx_dlss_sdk/nvsdk_ngx_defs.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/nvngx_dlss_sdk/nvsdk_ngx_defs.h"
+                  },
+                  {
+                      "path":  "external/nvngx_dlss_sdk/nvsdk_ngx_defs_dlssd.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_defs_dlssd.h"
+                  },
+                  {
+                      "path":  "external/nvngx_dlss_sdk/nvsdk_ngx_defs_dlssg.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_defs_dlssg.h"
+                  },
+                  {
+                      "path":  "external/nvngx_dlss_sdk/nvsdk_ngx_defs_vk.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_defs_vk.h"
+                  },
+                  {
+                      "path":  "external/nvngx_dlss_sdk/nvsdk_ngx_helpers.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_helpers.h"
+                  },
+                  {
+                      "path":  "external/nvngx_dlss_sdk/nvsdk_ngx_helpers_dlssd.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_helpers_dlssd.h"
+                  },
+                  {
+                      "path":  "external/nvngx_dlss_sdk/nvsdk_ngx_helpers_dlssd_cuda.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_helpers_dlssd_cuda.h"
+                  },
+                  {
+                      "path":  "external/nvngx_dlss_sdk/nvsdk_ngx_helpers_dlssd_vk.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_helpers_dlssd_vk.h"
+                  },
+                  {
+                      "path":  "external/nvngx_dlss_sdk/nvsdk_ngx_helpers_dlssg.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_helpers_dlssg.h"
+                  },
+                  {
+                      "path":  "external/nvngx_dlss_sdk/nvsdk_ngx_helpers_dlssg_vk.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_helpers_dlssg_vk.h"
+                  },
+                  {
+                      "path":  "external/nvngx_dlss_sdk/nvsdk_ngx_helpers_vk.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/nvngx_dlss_sdk/nvsdk_ngx_helpers_vk.h"
+                  },
+                  {
+                      "path":  "external/nvngx_dlss_sdk/nvsdk_ngx_params.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/nvngx_dlss_sdk/nvsdk_ngx_params.h"
+                  },
+                  {
+                      "path":  "external/nvngx_dlss_sdk/nvsdk_ngx_params_dlssd.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_params_dlssd.h"
+                  },
+                  {
+                      "path":  "external/nvngx_dlss_sdk/nvsdk_ngx_params_dlssg.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_params_dlssg.h"
+                  },
+                  {
+                      "path":  "external/nvngx_dlss_sdk/nvsdk_ngx_vk.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/nvngx_dlss_sdk/nvsdk_ngx_vk.h"
+                  },
+                  {
+                      "path":  "external/nvngx_dlss_sdk/regs/DisableSignatureOverride.reg",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/nvngx_dlss_sdk/regs/DisableSignatureOverride.reg"
+                  },
+                  {
+                      "path":  "external/nvngx_dlss_sdk/regs/EnableSignatureOverride.reg",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/nvngx_dlss_sdk/regs/EnableSignatureOverride.reg"
+                  },
+                  {
+                      "path":  "external/peripheral_warp/LICENSE",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "external/peripheral_warp/LICENSE"
+                  },
+                  {
+                      "path":  "external/peripheral_warp/SpatialWarp.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "external/peripheral_warp/SpatialWarp.h"
+                  },
+                  {
+                      "path":  "external/streamline/sl.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/streamline/sl.h"
+                  },
+                  {
+                      "path":  "external/streamline/sl_appidentity.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/streamline/sl_appidentity.h"
+                  },
+                  {
+                      "path":  "external/streamline/sl_consts.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/streamline/sl_consts.h"
+                  },
+                  {
+                      "path":  "external/streamline/sl_core_api.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/streamline/sl_core_api.h"
+                  },
+                  {
+                      "path":  "external/streamline/sl_core_types.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/streamline/sl_core_types.h"
+                  },
+                  {
+                      "path":  "external/streamline/sl_device_wrappers.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/streamline/sl_device_wrappers.h"
+                  },
+                  {
+                      "path":  "external/streamline/sl_dlss.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/streamline/sl_dlss.h"
+                  },
+                  {
+                      "path":  "external/streamline/sl_dlss_g.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/streamline/sl_dlss_g.h"
+                  },
+                  {
+                      "path":  "external/streamline/sl_helpers.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/streamline/sl_helpers.h"
+                  },
+                  {
+                      "path":  "external/streamline/sl_helpers_vk.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/streamline/sl_helpers_vk.h"
+                  },
+                  {
+                      "path":  "external/streamline/sl_hooks.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/streamline/sl_hooks.h"
+                  },
+                  {
+                      "path":  "external/streamline/sl_matrix_helpers.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/streamline/sl_matrix_helpers.h"
+                  },
+                  {
+                      "path":  "external/streamline/sl_pcl.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/streamline/sl_pcl.h"
+                  },
+                  {
+                      "path":  "external/streamline/sl_reflex.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/streamline/sl_reflex.h"
+                  },
+                  {
+                      "path":  "external/streamline/sl_result.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/streamline/sl_result.h"
+                  },
+                  {
+                      "path":  "external/streamline/sl_security.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/streamline/sl_security.h"
+                  },
+                  {
+                      "path":  "external/streamline/sl_struct.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/streamline/sl_struct.h"
+                  },
+                  {
+                      "path":  "external/streamline/sl_template.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/streamline/sl_template.h"
+                  },
+                  {
+                      "path":  "external/streamline/sl_version.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/streamline/sl_version.h"
+                  },
+                  {
+                      "path":  "external/streamline1/sl1.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/streamline1/sl1.h"
+                  },
+                  {
+                      "path":  "external/streamline1/sl1_consts.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/streamline1/sl1_consts.h"
+                  },
+                  {
+                      "path":  "external/streamline1/sl1_reflex.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "external/streamline1/sl1_reflex.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/design/frame-hold.md",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/design/frame-hold.md"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/design/pre-sr-multipass.md",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/design/pre-sr-multipass.md"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_Capture.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_Capture.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_CompatibilityRuntime.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_CompatibilityRuntime.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_CompatibilityRuntime.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_CompatibilityRuntime.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_CompatibilityRuntimePaths.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_CompatibilityRuntimePaths.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_Exposure.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_Exposure.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_FinishedPictureBridge_Dx11.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_FinishedPictureBridge_Dx11.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_FinishedReady.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_FinishedReady.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_GpuLifetime.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_GpuLifetime.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_GpuLifetime.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_GpuLifetime.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_HoldParameters_Dx12.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_HoldParameters_Dx12.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_Image_Vk.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_Image_Vk.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork), patched by NODIX",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_Menu.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_MenuControls.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork), patched by NODIX",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_MenuControls.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_MenuOverlay.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_MenuOverlay.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_MenuOverlay.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_MenuOverlay.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_MenuSections.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_MenuSections.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_ModelParameters.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_ModelParameters.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_NgxDiagnostics.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_NgxDiagnostics.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_NgxDiagnostics.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_NgxDiagnostics.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_Pipeline_Dx12.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_Pipeline_Dx12.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_Pipeline_Dx12.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_Pipeline_Dx12.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_PipelineCapture.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_PipelineCapture.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_PipelineUi.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_PipelineUi.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_Placement.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_Placement.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_Proxy.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_Proxy.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_Proxy.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_Proxy.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_Readback.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_Readback.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_RuntimeImports.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_RuntimeImports.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_Status.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_Status.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_Status.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_Status.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_StreamlinePicture.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_StreamlinePicture.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_StreamlinePicture.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_StreamlinePicture.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_Upscaler.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_Upscaler.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNr_VkExtensions.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNr_VkExtensions.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNrFeature_Dx12.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork), patched by NODIX",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNrFeature_Dx12.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNrFeature_Vk.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNrFeature_Vk.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNrFeature_Vk.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNrFeature_Vk.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNrFeature_Vk_Internal.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNrFeature_Vk_Internal.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNrFeature_Vk_Model.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNrFeature_Vk_Model.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNrFeature_Vk_Resources.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNrFeature_Vk_Resources.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNrFinished_Vk.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNrFinished_Vk.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNrFinished_Vk.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNrFinished_Vk.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/DlssNrPipeline_Vk.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/DlssNrPipeline_Vk.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/PassProfiles.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/PassProfiles.h"
+                  },
+                  {
+                      "path":  "OptiScaler/dlssnr/README.md",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/dlssnr/README.md"
+                  },
+                  {
+                      "path":  "OptiScaler/framegen/supermotion/include/nvofa/nvOpticalFlowCommon.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "mbucchia/Optical-Flow-SDK",
+                      "commit":  "54e68293b4898a530bc07e4d7df71efbc5d30f9b",
+                      "from":  "NvOFInterface/nvOpticalFlowCommon.h"
+                  },
+                  {
+                      "path":  "OptiScaler/framegen/supermotion/include/nvofa/nvOpticalFlowD3D12.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "mbucchia/Optical-Flow-SDK",
+                      "commit":  "54e68293b4898a530bc07e4d7df71efbc5d30f9b",
+                      "from":  "NvOFInterface/nvOpticalFlowD3D12.h"
+                  },
+                  {
+                      "path":  "OptiScaler/framegen/supermotion/include/nvsdk_ngx.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx.h"
+                  },
+                  {
+                      "path":  "OptiScaler/framegen/supermotion/include/nvsdk_ngx_defs.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_defs.h"
+                  },
+                  {
+                      "path":  "OptiScaler/framegen/supermotion/include/nvsdk_ngx_defs_dlssd.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_defs_dlssd.h"
+                  },
+                  {
+                      "path":  "OptiScaler/framegen/supermotion/include/nvsdk_ngx_defs_dlssg.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_defs_dlssg.h"
+                  },
+                  {
+                      "path":  "OptiScaler/framegen/supermotion/include/nvsdk_ngx_defs_vk.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_defs_vk.h"
+                  },
+                  {
+                      "path":  "OptiScaler/framegen/supermotion/include/nvsdk_ngx_helpers.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_helpers.h"
+                  },
+                  {
+                      "path":  "OptiScaler/framegen/supermotion/include/nvsdk_ngx_helpers_dlssd.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_helpers_dlssd.h"
+                  },
+                  {
+                      "path":  "OptiScaler/framegen/supermotion/include/nvsdk_ngx_helpers_dlssd_cuda.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_helpers_dlssd_cuda.h"
+                  },
+                  {
+                      "path":  "OptiScaler/framegen/supermotion/include/nvsdk_ngx_helpers_dlssd_vk.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_helpers_dlssd_vk.h"
+                  },
+                  {
+                      "path":  "OptiScaler/framegen/supermotion/include/nvsdk_ngx_helpers_dlssg.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_helpers_dlssg.h"
+                  },
+                  {
+                      "path":  "OptiScaler/framegen/supermotion/include/nvsdk_ngx_helpers_dlssg_vk.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_helpers_dlssg_vk.h"
+                  },
+                  {
+                      "path":  "OptiScaler/framegen/supermotion/include/nvsdk_ngx_helpers_vk.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_helpers_vk.h"
+                  },
+                  {
+                      "path":  "OptiScaler/framegen/supermotion/include/nvsdk_ngx_params.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_params.h"
+                  },
+                  {
+                      "path":  "OptiScaler/framegen/supermotion/include/nvsdk_ngx_params_dlssd.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_params_dlssd.h"
+                  },
+                  {
+                      "path":  "OptiScaler/framegen/supermotion/include/nvsdk_ngx_params_dlssg.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_params_dlssg.h"
+                  },
+                  {
+                      "path":  "OptiScaler/framegen/supermotion/include/nvsdk_ngx_vk.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "NVIDIA/DLSS",
+                      "commit":  "a291cc7d2cc642a51566f3dfd5376f635cd1b284",
+                      "from":  "include/nvsdk_ngx_vk.h"
+                  },
+                  {
+                      "path":  "OptiScaler/include/nvofa/nvOpticalFlowCommon.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "mbucchia/Optical-Flow-SDK",
+                      "commit":  "54e68293b4898a530bc07e4d7df71efbc5d30f9b",
+                      "from":  "NvOFInterface/nvOpticalFlowCommon.h"
+                  },
+                  {
+                      "path":  "OptiScaler/include/nvofa/nvOpticalFlowD3D12.h",
+                      "owner":  "NVIDIA",
+                      "repo":  "mbucchia/Optical-Flow-SDK",
+                      "commit":  "54e68293b4898a530bc07e4d7df71efbc5d30f9b",
+                      "from":  "NvOFInterface/nvOpticalFlowD3D12.h"
+                  },
+                  {
+                      "path":  "OptiScaler/include/sl.param/parameters.cpp",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "OptiScaler/include/sl.param/parameters.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/include/sl.param/parameters.h",
+                      "owner":  "NVIDIA (via upstream OptiScaler)",
+                      "repo":  "optiscaler/OptiScaler",
+                      "commit":  "2683a00dfa792342c3c3019cd5473e36b665252d",
+                      "from":  "OptiScaler/include/sl.param/parameters.h"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_ActiveColor.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_ActiveColor.h"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_Common.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_Common.h"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12.h"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_DeferredSr.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_DeferredSr.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_DenoiseFirst.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_DenoiseFirst.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_Encode.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_Encode.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_Enlarge.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_Enlarge.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_Evaluate.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_Evaluate.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_FinishedCompose.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_FinishedCompose.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_FinishedQueue.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_FinishedQueue.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_Hold.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_Hold.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_Late.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_Late.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_Models.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_Models.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_ModelState.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_ModelState.h"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_Resources.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_Resources.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_Run.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_Run.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_State.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork), patched by NODIX",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_State.h"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_Status.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_Dx12_Status.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_GpuTime.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_GpuTime.h"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_Guides.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_Guides.h"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_ResidualPair.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_ResidualPair.h"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_SeamClock.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_SeamClock.h"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_Spatial.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_Spatial.h"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_Upscaler_Dx12.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_Upscaler_Dx12.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_Upscaler_Dx12.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_Upscaler_Dx12.h"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_Vk.cpp",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_Vk.cpp"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/DlssNr_Vk.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/DlssNr_Vk.h"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/build_spatial.bat",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/build_spatial.bat"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr.hlsl",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr.hlsl"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_denoise_first.hlsl",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_denoise_first.hlsl"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_denoise_first_Shader.cso",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_denoise_first_Shader.cso"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_denoise_first_Shader.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_denoise_first_Shader.h"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_finished_color.hlsl",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_finished_color.hlsl"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_finished_color_Shader.cso",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_finished_color_Shader.cso"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_finished_color_Shader.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_finished_color_Shader.h"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_finished_color_Shader_Vk.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_finished_color_Shader_Vk.h"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_finished_color_Shader_Vk.spv",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_finished_color_Shader_Vk.spv"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_quality.hlsli",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_quality.hlsli"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_residual.hlsl",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_residual.hlsl"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_residual_Shader.cso",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_residual_Shader.cso"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_residual_Shader.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_residual_Shader.h"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_residual_Shader_Vk.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_residual_Shader_Vk.h"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_residual_Shader_Vk.spv",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_residual_Shader_Vk.spv"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_resize.hlsli",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_resize.hlsli"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/DlssNr_Shader.cso",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/DlssNr_Shader.cso"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/DlssNr_Shader.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/DlssNr_Shader.h"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/DlssNr_Shader_Vk.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/DlssNr_Shader_Vk.h"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/DlssNr_Shader_Vk.spv",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/DlssNr_Shader_Vk.spv"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial.hlsl",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial.hlsl"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_guides_Shader.cso",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_guides_Shader.cso"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_guides_Shader.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_guides_Shader.h"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_guides_Shader_Vk.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_guides_Shader_Vk.h"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_guides_Shader_Vk.spv",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_guides_Shader_Vk.spv"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_Shader.cso",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_Shader.cso"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_Shader.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_Shader.h"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_Shader_Vk.h",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_Shader_Vk.h"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_Shader_Vk.spv",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_Shader_Vk.spv"
+                  },
+                  {
+                      "path":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_warp.hlsli",
+                      "owner":  "wilsjo2/Dagherbou (DLSS NR fork)",
+                      "repo":  "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+                      "commit":  "6125a75b37f7e2a408e31934f4827e5660429203",
+                      "from":  "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_warp.hlsli"
+                  }
+              ],
+    "submodules":  [
+                       {
+                           "path":  "external/simpleini",
+                           "url":  "https://github.com/brofield/simpleini",
+                           "commit":  "6048871ea9ee0ec24be5bd099d161a10567d7dc2"
+                       },
+                       {
+                           "path":  "external/unordered_dense",
+                           "url":  "https://github.com/martinus/unordered_dense.git",
+                           "commit":  "73f3cbb237e84d483afafc743f1f14ec53e12314"
+                       },
+                       {
+                           "path":  "external/xess",
+                           "url":  "https://github.com/intel/xess.git",
+                           "commit":  "8fe81bdbbaf00b3c1b733fd0d830c333dc84e6f0"
+                       },
+                       {
+                           "path":  "external/vulkan",
+                           "url":  "https://github.com/KhronosGroup/Vulkan-Headers.git",
+                           "commit":  "8864cdc896bbc2a9b6eb36b3218fc9ef57908d77"
+                       },
+                       {
+                           "path":  "external/spdlog",
+                           "url":  "https://github.com/gabime/spdlog.git",
+                           "commit":  "faa0a7a9c5a3550ed5461fab7d8e31c37fd1a2ef"
+                       },
+                       {
+                           "path":  "external/FidelityFX-SDK",
+                           "url":  "https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK",
+                           "commit":  "c6efa6bf7f2027b3ec94f28578bb5965eabb9e55"
+                       },
+                       {
+                           "path":  "external/magic_enum",
+                           "url":  "https://github.com/Neargye/magic_enum",
+                           "commit":  "a733a2ea665ca5d72b7270f0334bf2e7b82bd0cc"
+                       },
+                       {
+                           "path":  "external/FidelityFX-SDK-v2",
+                           "url":  "https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK.git",
+                           "commit":  "7539ae8b6568ad29ed78a753404351daf3b5cca7"
+                       },
+                       {
+                           "path":  "external/nvapi",
+                           "url":  "https://github.com/NVIDIA/nvapi.git",
+                           "commit":  "9b181ea572f680327fe01a14a0f1f41c78034104"
+                       }
+                   ],
+    "patches":  [
+                    "patches/dlssnr-nodix.patch"
+                ]
+}

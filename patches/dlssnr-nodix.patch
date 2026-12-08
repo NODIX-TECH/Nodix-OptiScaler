@@ -1,0 +1,59 @@
+diff --git a/OptiScaler/dlssnr/DlssNrFeature_Dx12.h b/OptiScaler/dlssnr/DlssNrFeature_Dx12.h
+index ee58781..e268118 100644
+--- a/OptiScaler/dlssnr/DlssNrFeature_Dx12.h
++++ b/OptiScaler/dlssnr/DlssNrFeature_Dx12.h
+@@ -10,7 +10,7 @@
+ namespace DlssNr
+ {
+ inline constexpr unsigned int MaxPassCount = 30;
+-inline constexpr unsigned int DefaultMaxPassCount = 3;
++inline constexpr unsigned int DefaultMaxPassCount = 6; // NODIX (r135): x6 without the unlock (owner's request)
+ inline constexpr GUID FinishedColorSpaceKey = {
+     0x34a31e7b, 0x84c5, 0x44ef, { 0xa7, 0x4d, 0x6b, 0xd3, 0x60, 0x8c, 0xe5, 0x22 }
+ };
+diff --git a/OptiScaler/dlssnr/DlssNr_Menu.cpp b/OptiScaler/dlssnr/DlssNr_Menu.cpp
+index 769a5dd..d831679 100644
+--- a/OptiScaler/dlssnr/DlssNr_Menu.cpp
++++ b/OptiScaler/dlssnr/DlssNr_Menu.cpp
+@@ -138,7 +138,8 @@ void RenderMenu(Config* config, float menuResScale)
+ {
+     using namespace MenuSections;
+     ImGui::Spacing();
+-    if (auto header = ScopedCollapsingHeader("DLSS Neural Rendering"); header.IsHeaderOpen())
++    if (auto header = ScopedCollapsingHeader("DLSS Neural Rendering", ImGuiTreeNodeFlags_DefaultOpen);
++        header.IsHeaderOpen())
+     {
+         ScopedIndent indent {};
+         const float toggleGap = ImGui::GetStyle().ItemSpacing.x;
+diff --git a/OptiScaler/dlssnr/DlssNr_MenuControls.cpp b/OptiScaler/dlssnr/DlssNr_MenuControls.cpp
+index c29ae64..0121e10 100644
+--- a/OptiScaler/dlssnr/DlssNr_MenuControls.cpp
++++ b/OptiScaler/dlssnr/DlssNr_MenuControls.cpp
+@@ -307,7 +307,7 @@ template <typename Option> static void NrModelCombo(Option* opt, bool allowInher
+ void RenderModel(Config* config)
+ {
+     bool unlockPasses = config->DlssNrUnlockPasses.value_or_default();
+-    const int menuPassLimit = unlockPasses ? 10 : 2;
++    const int menuPassLimit = unlockPasses ? 10 : 6; // NODIX (r135): up to x6 without the unlock
+     static int passes = 1;
+     static bool editingPasses = false;
+     if (!editingPasses)
+@@ -319,7 +319,7 @@ void RenderModel(Config* config)
+     if (ImGui::Checkbox("Unlock up to 10 passes", &unlockPasses))
+     {
+         config->DlssNrUnlockPasses = unlockPasses;
+-        config->DlssNrPasses = std::clamp(config->DlssNrPasses.value_or_default(), 1u, unlockPasses ? 10u : 2u);
++        config->DlssNrPasses = std::clamp(config->DlssNrPasses.value_or_default(), 1u, unlockPasses ? 10u : 6u);
+     }
+ 
+     static unsigned selectedPass = 0;
+diff --git a/OptiScaler/shaders/dlssnr/DlssNr_Dx12_State.h b/OptiScaler/shaders/dlssnr/DlssNr_Dx12_State.h
+index b8ddc7c..610d058 100644
+--- a/OptiScaler/shaders/dlssnr/DlssNr_Dx12_State.h
++++ b/OptiScaler/shaders/dlssnr/DlssNr_Dx12_State.h
+@@ -1,4 +1,5 @@
+ #pragma once
++#include <proxies/NVNGX_Proxy.h> // first: it pulls in CustomProviders.h, which needs the whole Config
+ #include "DlssNr_Dx12_ModelState.h"
+ #include <dlssnr/DlssNr_Placement.h>
+ #include <dlssnr/DlssNr_FinishedReady.h>

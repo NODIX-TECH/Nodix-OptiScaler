@@ -1,0 +1,70 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\logo.ico</ApplicationIcon>
+    <AssemblyName>NODIX OptiScaler</AssemblyName>
+    <RootNamespace>NODIX_OPTICSALER</RootNamespace>
+
+    <!-- Authorship, rights & version stamped into the executable's file details
+         (as DLSS 5 MANAGER). The numbers follow <Version>: change only that one. -->
+    <Product>NODIX OptiScaler</Product>
+    <AssemblyTitle>NODIX OptiScaler</AssemblyTitle>
+    <Company>NODIX TECH</Company>
+    <Authors>NODIX TECH</Authors>
+    <Description>NODIX OptiScaler — built by NODIX TECH.</Description>
+    <Copyright>© 2026 NODIX TECH. All rights reserved.</Copyright>
+    <Version>1.0.0</Version>
+    <AssemblyVersion>$(Version).0</AssemblyVersion>
+    <FileVersion>$(Version).0</FileVersion>
+    <InformationalVersion>$(Version)</InformationalVersion>
+    <!-- Restored for win-x64 with every build, so the portable publish
+         (FolderProfile) never finds the assets without its target. -->
+    <RuntimeIdentifiers>win-x64</RuntimeIdentifiers>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <AvaloniaResource Include="Assets\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="Models\GameItem.fs" />
+    <Compile Include="Services\AppLog.fs" />
+    <Compile Include="Services\GameAnalyzer.fs" />
+    <Compile Include="Services\AntiCheat.fs" />
+    <Compile Include="Services\IconExtractor.fs" />
+    <Compile Include="Services\SteamCovers.fs" />
+    <Compile Include="Services\GameScanner.fs" />
+    <Compile Include="Services\AnalysisStore.fs" />
+    <Compile Include="Services\GameOptions.fs" />
+    <Compile Include="Services\Releases.fs" />
+    <Compile Include="Services\OptiInstaller.fs" />
+    <Compile Include="Services\LogSender.fs" />
+    <Compile Include="ViewModels\ViewModelBase.fs" />
+    <Compile Include="ViewModels\GameCardViewModel.fs" />
+    <Compile Include="ViewModels\CustomizeViewModel.fs" />
+    <Compile Include="ViewModels\ManualRingViewModel.fs" />
+    <Compile Include="ViewModels\UpdatesViewModel.fs" />
+    <Compile Include="ViewModels\MainViewModel.fs" />
+    <Compile Include="Views\MainWindow.axaml.fs" />
+    <Compile Include="ViewLocator.fs" />
+    <Compile Include="App.axaml.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="12.1.0" />
+    <PackageReference Include="Avalonia.Desktop" Version="12.1.0" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.1.0" />
+    <PackageReference Include="Avalonia.Fonts.Inter" Version="12.1.0" />
+    <PackageReference Include="AvaloniaUI.DiagnosticsSupport" Version="2.2.3">
+      <IncludeAssets Condition="'$(Configuration)' != 'Debug'">None</IncludeAssets>
+      <PrivateAssets Condition="'$(Configuration)' != 'Debug'">All</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+    <PackageReference Include="Microsoft.Win32.Registry" Version="5.0.0" />
+    <PackageReference Include="SharpCompress" Version="0.50.12" />
+    <PackageReference Include="System.Drawing.Common" Version="8.0.0" />
+  </ItemGroup>
+</Project>

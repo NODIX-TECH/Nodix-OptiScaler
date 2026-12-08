@@ -1,0 +1,154 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="NODIX_OPTICSALER.App"
+             xmlns:local="using:NODIX_OPTICSALER"
+             RequestedThemeVariant="Dark">
+
+    <Application.DataTemplates>
+        <local:ViewLocator />
+    </Application.DataTemplates>
+
+    <Application.Resources>
+        <!-- Popups (lists, menus, tooltips): deep navy glass with a blue rim, as the panels -->
+        <LinearGradientBrush x:Key="PopupGlassBrush" StartPoint="0%,0%" EndPoint="0%,100%">
+            <GradientStop Offset="0" Color="#F5122650" />
+            <GradientStop Offset="1" Color="#F50A1634" />
+        </LinearGradientBrush>
+        <LinearGradientBrush x:Key="PopupRimBrush" StartPoint="0%,0%" EndPoint="100%,100%">
+            <GradientStop Offset="0" Color="#6FA6EE" />
+            <GradientStop Offset="0.5" Color="#2B4C8E" />
+            <GradientStop Offset="1" Color="#4F7CC8" />
+        </LinearGradientBrush>
+        <!-- Switches in the app's blue -->
+        <SolidColorBrush x:Key="ToggleSwitchFillOn" Color="#2F86EE" />
+        <SolidColorBrush x:Key="ToggleSwitchFillOnPointerOver" Color="#3D97F5" />
+        <SolidColorBrush x:Key="ToggleSwitchFillOnPressed" Color="#2577D8" />
+        <SolidColorBrush x:Key="ToggleSwitchFillOff" Color="#990E1A3C" />
+        <SolidColorBrush x:Key="ToggleSwitchFillOffPointerOver" Color="#B0142650" />
+        <SolidColorBrush x:Key="ToggleSwitchStrokeOff" Color="#4F7CC8" />
+        <SolidColorBrush x:Key="ToggleSwitchStrokeOffPointerOver" Color="#6FA6EE" />
+        <SolidColorBrush x:Key="ToggleSwitchKnobFillOff" Color="#9FB4DC" />
+        <!-- Fluent's own menu colours, so a hovered item is the app's blue -->
+        <SolidColorBrush x:Key="MenuFlyoutItemBackgroundPointerOver" Color="#C81B62B4" />
+        <SolidColorBrush x:Key="MenuFlyoutItemBackgroundPressed" Color="#E01B62B4" />
+        <SolidColorBrush x:Key="MenuFlyoutItemForegroundPointerOver" Color="#FFFFFF" />
+        <SolidColorBrush x:Key="MenuFlyoutPresenterBackground" Color="#F20E1C3E" />
+        <SolidColorBrush x:Key="MenuFlyoutPresenterBorderBrush" Color="#4F7CC8" />
+        <!-- Fluent's own list colours, so the drop-down is navy and not grey -->
+        <SolidColorBrush x:Key="ComboBoxDropDownBackground" Color="#F20E1C3E" />
+        <SolidColorBrush x:Key="ComboBoxDropDownBorderBrush" Color="#4F7CC8" />
+        <SolidColorBrush x:Key="ComboBoxItemBackgroundPointerOver" Color="#3A2F6FD0" />
+        <SolidColorBrush x:Key="ComboBoxItemBackgroundSelected" Color="#D01B62B4" />
+        <SolidColorBrush x:Key="ComboBoxItemBackgroundSelectedPointerOver" Color="#D01B62B4" />
+        <SolidColorBrush x:Key="ComboBoxItemBackgroundPressed" Color="#552F6FD0" />
+        <LinearGradientBrush x:Key="PopupSelectedBrush" StartPoint="0%,50%" EndPoint="100%,50%">
+            <GradientStop Offset="0" Color="#D01B62B4" />
+            <GradientStop Offset="1" Color="#C0284F8E" />
+        </LinearGradientBrush>
+    </Application.Resources>
+
+    <Application.Styles>
+        <FluentTheme />
+
+        <!-- ============ TOOLTIP ============ -->
+        <Style Selector="ToolTip">
+            <Setter Property="Background" Value="{StaticResource PopupGlassBrush}" />
+            <Setter Property="BorderBrush" Value="{StaticResource PopupRimBrush}" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="CornerRadius" Value="14" />
+            <Setter Property="Padding" Value="13,6" />
+            <Setter Property="Foreground" Value="#E8EFFF" />
+            <Setter Property="FontSize" Value="12" />
+            <Setter Property="FontWeight" Value="Medium" />
+        </Style>
+        <Style Selector="ToolTip /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="0" />
+        </Style>
+
+        <!-- ============ COMBO BOX (the box and its list) ============ -->
+        <Style Selector="ComboBox:pointerover /template/ Border#Background">
+            <Setter Property="Background" Value="#C0142650" />
+            <Setter Property="BorderBrush" Value="#6FA6EE" />
+        </Style>
+        <Style Selector="ComboBox:focus /template/ Border#Background">
+            <Setter Property="BorderBrush" Value="#6FA6EE" />
+        </Style>
+        <Style Selector="ComboBox /template/ Border#PopupBorder">
+            <Setter Property="Background" Value="{StaticResource PopupGlassBrush}" />
+            <Setter Property="BorderBrush" Value="{StaticResource PopupRimBrush}" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="CornerRadius" Value="18" />
+            <Setter Property="Padding" Value="5" />
+        </Style>
+        <Style Selector="ComboBox /template/ ScrollViewer">
+            <Setter Property="Background" Value="Transparent" />
+        </Style>
+
+        <Style Selector="ComboBoxItem">
+            <Setter Property="Foreground" Value="#DCE6FB" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="CornerRadius" Value="15" />
+            <Setter Property="Padding" Value="12,7" />
+            <Setter Property="Margin" Value="1" />
+        </Style>
+        <Style Selector="ComboBoxItem /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="CornerRadius" Value="15" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="Foreground" Value="#DCE6FB" />
+        </Style>
+        <Style Selector="ComboBoxItem:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="#3A2F6FD0" />
+            <Setter Property="Foreground" Value="#FFFFFF" />
+        </Style>
+        <Style Selector="ComboBoxItem:pressed /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="#552F6FD0" />
+        </Style>
+        <Style Selector="ComboBoxItem:selected /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="{StaticResource PopupSelectedBrush}" />
+            <Setter Property="Foreground" Value="#FFFFFF" />
+        </Style>
+        <Style Selector="ComboBoxItem:selected:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="{StaticResource PopupSelectedBrush}" />
+            <Setter Property="Foreground" Value="#FFFFFF" />
+        </Style>
+
+        <!-- ============ MENU (Game List) ============ -->
+        <Style Selector="MenuFlyoutPresenter">
+            <Setter Property="Background" Value="{StaticResource PopupGlassBrush}" />
+            <Setter Property="BorderBrush" Value="{StaticResource PopupRimBrush}" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="CornerRadius" Value="22" />
+            <Setter Property="Padding" Value="6" />
+        </Style>
+        <Style Selector="MenuFlyoutPresenter /template/ ScrollViewer">
+            <Setter Property="Background" Value="Transparent" />
+        </Style>
+        <Style Selector="MenuFlyoutPresenter MenuItem">
+            <Setter Property="Foreground" Value="#DCE6FB" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="Padding" Value="14,9" />
+            <Setter Property="Margin" Value="1" />
+            <Setter Property="CornerRadius" Value="17" />
+            <Setter Property="FontSize" Value="13.5" />
+            <Setter Property="FontWeight" Value="Medium" />
+        </Style>
+        <Style Selector="MenuFlyoutPresenter MenuItem /template/ Border">
+            <Setter Property="CornerRadius" Value="17" />
+        </Style>
+        <Style Selector="MenuFlyoutPresenter MenuItem /template/ Border#PART_LayoutRoot">
+            <Setter Property="CornerRadius" Value="17" />
+            <Setter Property="Background" Value="Transparent" />
+        </Style>
+        <Style Selector="MenuFlyoutPresenter MenuItem:pointerover /template/ Border#PART_LayoutRoot">
+            <Setter Property="Background" Value="{StaticResource PopupSelectedBrush}" />
+        </Style>
+        <Style Selector="MenuFlyoutPresenter MenuItem:pointerover /template/ ContentPresenter#PART_HeaderPresenter">
+            <Setter Property="Foreground" Value="#FFFFFF" />
+        </Style>
+        <Style Selector="MenuFlyoutPresenter Separator">
+            <Setter Property="Background" Value="#2C4A88" />
+            <Setter Property="Margin" Value="8,4" />
+        </Style>
+    </Application.Styles>
+</Application>
